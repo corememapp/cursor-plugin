@@ -1,5 +1,7 @@
 # CoreMem for Cursor
 
+> **CoreMem shut down on December 31, 2026.** This repository is archived and no longer maintained.
+
 A Cursor plugin that connects your [CoreMem](https://coremem.app) mems to your coding sessions. Relevant context loads automatically, and you can propose updates back to your mem store without leaving the editor.
 
 This plugin uses the [CoreMem MCP server](https://coremem.app/developers?tab=cursor#connect) for all reads and writes.
